@@ -1,0 +1,6 @@
+{
+  "appId": "com.zenomix.turbox360",
+  "appName": "Turbo X360 3D",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
