@@ -2,7 +2,7 @@ import * as THREE from 'three';
 import './style.css';
 const app=document.querySelector('#app'),speedEl=document.querySelector('#speed'),scoreEl=document.querySelector('#score'),message=document.querySelector('#message'),headline=document.querySelector('#headline'),subline=document.querySelector('#subline'),startBtn=document.querySelector('#start');
 const scene=new THREE.Scene();scene.background=new THREE.Color(0x86b9d6);scene.fog=new THREE.Fog(0x86b9d6,42,190);
-const camera=new THREE.PerspectiveCamera( sixty=62,innerWidth/innerHeight,.1,260);camera.position.set(0,5.5,10.5);camera.lookAt(0,0,0);
+const camera=new THREE.PerspectiveCamera(62,innerWidth/innerHeight,.1,260);camera.position.set(0,5.5,10.5);camera.lookAt(0,0,0);
 const renderer=new THREE.WebGLRenderer({antialias:true,powerPreference:'high-performance'});renderer.setPixelRatio(Math.min(devicePixelRatio,1.7));renderer.setSize(innerWidth,innerHeight);renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.15;app.prepend(renderer.domElement);
 scene.add(new THREE.HemisphereLight(0xd8efff,0x35402b,2));
 const sun=new THREE.DirectionalLight(0xfff0d1,2.4);sun.position.set(-7,13,8);sun.castShadow=true;sun.shadow.mapSize.set(1024,1024);scene.add(sun);
